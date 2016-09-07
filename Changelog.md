@@ -1,1 +1,63 @@
-Changelog
+## v0.5.2 - Minor alpha release
+* Bug fix of the Storm example
+* Addition of a second example for Storm
+* Update of the HadoopMR example
+* Update of HadoopMR and Storm examples
+* Rename DAM Feature (append ".feature" suffix)
+* Update examples of Storm
+    
+## v0.5.1 - Minor alpha release
+* Update plugin's metadata
+* Rename example folders
+* Update Activity Diagram example
+* Updated some UML comments in the Activity Diagram
+* Delete unused project file, add link in comment
+* New storm example
+* Build new version with changes in #10 and #11, prepare 
+
+## v0.5.0 - Major alpha release
+* Upgrade to version 5.2 (Neon)
+* Added examples project
+* Make DTSMCore classes Abstract + Some DataTypes Packages to Profiles
+* Regenerate java code
+* Rename DPIM::DpimComputationNode.throughput to nodeThroughput
+* Update Hadoop and Storm to first release
+* Update README.md
+	
+## v0.4.0 - Major alpha release
+* Fix inadvertenly added Interfaces and enumerations and rebuild DTSM diagram
+* Fix issue #7 : DTSM::Storm::dependsOnZookeeper is now of type Zookeeper
+* Fix issue #4 : CoreComponent.realise is now of type CoreDirectAcyclicGraph
+* Synchronization with MARTE/DAM and DTSM::Core and DTSM::Storm
+* Added inheritances from MARTE/DAM
+* First version before adding inheritance relationships
+* Fix typo
+* Fix RefType and add new enums to diagram
+* Added a first implementation of the DTSM-Storm profile
+* Rename profile stereotypes
+* Improve diagrams to show FQN of MARTE metaclasses
+* Rename DICE profile feature
+* Update profiles extensions after packages renaming
+* Define profile extensions for Papyrus
+* Regenerate with DPIM package
+* Fix package declarations
+* Create the DICE profile plugins and implement the first version of the DPIM
+* Rename some DAM  packages to match the DICE profile naming conventions
+* Relax dependencies version (1.1.2 -> 1.1.0)
+* Update README.md
+
+## v0.2.0 - Major alpha release
+* Change minimum execution environment to Java 1.6
+* Update readme with new projects
+* Add UI feature
+* Add DAM UI plugin
+* Remove Update site from master (keep only in gh-pages)
+
+## v0.1.0 - Major alpha release
+* Fix profile definition to solve a problem when editing DAM complex datatypes
+* Update Update Site metadata
+* Update README.MD with the info of the new plugins
+* Add project info to update site
+* Rename DAM Profile feature
+* Add DAM feature and UpdateSite
+* Initial commit
