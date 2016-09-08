@@ -6,8 +6,8 @@ Next figure shows the UML activity diagram detailing all the steps of the POSIDO
 
 The arrival of new messages from sensors and boats is represented by the annotation `arrivalRate` of the initial state NMEAstream. The parameters `value`, `unit`, `statQ` and `source` are equivalents to the parameters of the `hostDemand` annotation. The initial node is marked as `open` for indicating that the messages arrives in streaming or real-time.
 
-![General view of the POSIDONIA UML activity diagram](https://github.com/dice-project/DICE-Profile/raw/master/doc/images/AD.png)
+![General view of the POSIDONIA UML activity diagram](https://github.com/dice-project/DICE-Profiles/raw/master/doc/images/AD.png)
 
 Finally, the last figure shows the UML deployment diagram. It details the deployment of all the logical components into the hardware resources. The annotation `poolSize` indicates the number of computational cores available on the server (`value=$aisParser`).
 
-![General view of the POSIDONIA UML deployment diagram](https://github.com/dice-project/DICE-Profile/raw/master/doc/images/DD.png)
+![General view of the POSIDONIA UML deployment diagram](https://github.com/dice-project/DICE-Profiles/raw/master/doc/images/DD.png)
