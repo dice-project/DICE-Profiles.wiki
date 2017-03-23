@@ -1,3 +1,34 @@
+## v0.12.2 - Minor alpha release
+* Enhancement of `DTSM::Core` to support reliability evaluation
+
+## v0.12.1 - Minor alpha release
+* Enhancement in DDSM profile
+
+## v0.12.0 - Mayor alpha release
+* Add `DTSM::Spark` profile
+
+## v0.11.0 - Mayor alpha release
+* Enhancements in DDSM profile
+* Bug fix in DTSM
+
+## v0.10.0 - Mayor alpha release
+* Enhancements in `DTSM::Storm` profile
+* Add implementation of SecureUML
+
+## v0.8.0 - Mayor alpha release
+* Change to p2 repository
+* Renaming of elements in DTSM package
+
+## v0.7.0 - Mayor alpha release
+* Add DDSM profile
+* Modification of DPIM profile (`<<DpimScenario>>`) to support definition of reliability measures
+
+## v0.6.0 - Mayor alpha release
+* Rename DAM Static profile feature to `com.masdes.dam.profile.feature` (`feature` suffix has been added to be consistent with the general naming scheme).
+  
+  This may affect dependencies from the DAM profile, but aligns the DICE/DAM profile with the latest release (as of July 2016) of the Simulation Tool (v0.3.0).
+
+
 ## v0.5.2 - Minor alpha release
 * Bug fix of the Storm example
 * Addition of a second example for Storm
