@@ -1,4 +1,4 @@
-# Introduction of the Profiles
+# Introduction to the profiles
 
 Data intensive applications that leverage Big Data technologies are rapidly gaining market trend. However, their design and quality assurance are far from satisfying software engineers needs. In fact, a CapGemini research shows that only 13% of organizations have achieved full-scale production for their Big Data implementations.
 
