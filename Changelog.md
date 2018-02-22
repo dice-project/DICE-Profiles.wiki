@@ -1,3 +1,37 @@
+## v0.13.1 - Minor alpha release
+* Conclusion of the Docker support at DDSM level
+* Updating attributes of Spark nodes at DTSM level
+
+## v0.13.0 - Minor alpha release
+* Adding support for DTSM-Tez
+
+## v0.12.8 - Minor alpha release
+* Adding support for Docker in DDSM profile.
+* Adding missing Spark config parameters at DDSM profile.
+* Updating Storm examples.
+
+## v0.12.7 - Minor alpha release
+* Support for Cassandra
+* Renaming of Spark stereotypes (transformation/action)
+* Renaming of enum types in library
+
+## v0.12.6 - Minor alpha release
+* Added ResourceType to SecUML profile
+* Added AWS as provider for deployment in DDSM
+
+## v0.12.5 - Minor alpha release
+* Update in DTSM Spark for performance
+* Hadoop extension for reliability
+* Spark extension for reliability
+
+## v0.12.4 - Minor alpha release
+* Support for MongoDB at DDSM
+
+## v0.12.3 - Minor alpha release
+* An updated version of the DICE profile at DDSM
+* Cleanup of types in DICE library
+
+
 ## v0.12.2 - Minor alpha release
 * Enhancement of `DTSM::Core` to support reliability evaluation
 
